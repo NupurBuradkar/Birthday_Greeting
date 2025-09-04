@@ -124,43 +124,44 @@
     <p>Vidhi! Unnati! Nupur!</p>
   </div>
 
-  <script>
-    // Flame flicker
-    const flame = document.querySelector(".flame");
+<script>
+  // Flame flicker
+  const flame = document.querySelector(".flame");
 
-    setInterval(() => {
-      const scale = 1 + Math.random() * 0.3;
-      const opacity = 0.6 + Math.random() * 0.4;
-      flame.style.transform = translateX(-50%) scale(${scale});
-      flame.style.opacity = opacity;
-    }, 150);
+  setInterval(() => {
+    const scale = 1 + Math.random() * 0.3;
+    const opacity = 0.6 + Math.random() * 0.4;
+    flame.style.transform = `translateX(-50%) scale(${scale})`;
+    flame.style.opacity = opacity;
+  }, 150);
 
-    // Birthday alert
-    window.onload = () => {
-      alert("🎉 Happy Birthday, Vidhi! Unnati! Nupur!🎂 Have a sweet day 💖");
-    };
+  // Birthday alert
+  window.onload = () => {
+    alert("🎉 Happy Birthday, Vidhi! Unnati! Nupur! 🎂 Have a sweet day 💖");
+  };
 
-    // Confetti effect
-    function createConfetti() {
-      const confetti = document.createElement("div");
-      confetti.classList.add("confetti");
-      document.body.appendChild(confetti);
+  // Confetti effect
+  function createConfetti() {
+    const confetti = document.createElement("div");
+    confetti.classList.add("confetti");
+    document.body.appendChild(confetti);
 
-      // Random position and color
-      confetti.style.left = Math.random() * window.innerWidth + "px";
-      confetti.style.backgroundColor = hsl(${Math.random() * 360}, 100%, 50%);
+    // Random position and color
+    confetti.style.left = Math.random() * window.innerWidth + "px";
+    confetti.style.backgroundColor = `hsl(${Math.random() * 360}, 100%, 50%)`;
 
-      // Random animation duration
-      const duration = 3 + Math.random() * 2;
-      confetti.style.animationDuration = duration + "s";
+    // Random animation duration
+    const duration = 3 + Math.random() * 2;
+    confetti.style.animationDuration = duration + "s";
 
-      // Remove after animation
-      setTimeout(() => {
-        confetti.remove();
-      }, duration * 1000);
-    }
+    // Remove after animation
+    setTimeout(() => {
+      confetti.remove();
+    }, duration * 1000);
+  }
 
-    setInterval(createConfetti, 200);
-  </script>
+  setInterval(createConfetti, 200);
+</script>
+
 </body>
 </html>
